@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emprego+ | Conectando talentos e oportunidades</title>
+    <meta name="description" content="Plataforma nacional de empregos que conecta talentos e oportunidades com inteligência artificial e design centrado no usuário.">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h1 class="logo">Emprego<span class="logo-plus">+</span></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#vagas" class="nav-link">Vagas</a></li>
+                    <li><a href="#candidatos" class="nav-link">Para Candidatos</a></li>
+                    <li><a href="#empresas" class="nav-link">Para Empresas</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn btn-outline">Entrar</button>
+                    <button class="btn btn-primary">Cadastrar</button>
+                </div>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h2 class="hero-title">
+                        Encontre sua próxima
+                        <span class="hero-highlight">oportunidade</span>
+                        com inteligência artificial
+                    </h2>
+                    <p class="hero-description">
+                        Conectamos talentos e empresas através de tecnologia avançada e design centrado no usuário. 
+                        Descubra vagas que realmente combinam com seu perfil.
+                    </p>
+                    
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <form class="search-form">
+                            <div class="search-input-group">
+                                <div class="search-field">
+                                    <label for="job-search" class="sr-only">Cargo ou palavra-chave</label>
+                                    <input 
+                                        type="text" 
+                                        id="job-search" 
+                                        placeholder="Cargo ou palavra-chave"
+                                        class="search-input"
+                                    >
+                                </div>
+                                <div class="search-field">
+                                    <label for="location-search" class="sr-only">Localização</label>
+                                    <input 
+                                        type="text" 
+                                        id="location-search" 
+                                        placeholder="Cidade ou estado"
+                                        class="search-input"
+                                    >
+                                </div>
+                                <button type="submit" class="search-btn">
+                                    <span class="search-icon">🔍</span>
+                                    Buscar Vagas
+                                </button>
+                            </div>
+                        </form>
+                        <div class="search-suggestions">
+                            <span class="suggestion-label">Sugestões:</span>
+                            <button class="suggestion-tag">Desenvolvedor</button>
+                            <button class="suggestion-tag">Designer</button>
+                            <button class="suggestion-tag">Marketing</button>
+                            <button class="suggestion-tag">Vendas</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Candidatos Ativos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3K+</span>
+                        <span class="stat-label">Empresas Parceiras</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Taxa de Satisfação</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Jobs Section -->
+        <section id="vagas" class="featured-jobs">
+            <div class="section-container">
+                <div class="section-header">
+                    <h3 class="section-title">Vagas em Destaque</h3>
+                    <p class="section-description">
+                        Oportunidades selecionadas especialmente para você
+                    </p>
+                </div>
+                
+                <div class="jobs-grid">
+                    <!-- Job Card 1 -->
+                    <article class="job-card">
+                        <div class="job-header">
+                            <div class="company-info">
+                                <div class="company-logo">T</div>
+                                <div class="company-details">
+                                    <h4 class="job-title">Desenvolvedor Full Stack</h4>
+                                    <p class="company-name">TechCorp</p>
+                                </div>
+                            </div>
+                            <div class="match-score">
+                                <span class="match-badge">95% match</span>
+                            </div>
+                        </div>
+                        
+                        <div class="job-details">
+                            <div class="job-meta">
+                                <span class="job-location">📍 São Paulo, SP</span>
+                                <span class="job-type">💼 CLT</span>
+                                <span class="job-remote">🏠 Remoto</span>
+                            </div>
+                            <div class="job-salary">R$ 8.000 - R$ 12.000</div>
+                        </div>
+                        
+                        <div class="job-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">TypeScript</span>
+                        </div>
+                        
+                        <div class="job-actions">
+                            <button class="btn btn-outline btn-small">Ver Detalhes</button>
+                            <button class="btn btn-primary btn-small">Candidatar-se</button>
+                        </div>
+                    </article>
+
+                    <!-- Job Card 2 -->
+                    <article class="job-card">
+                        <div class="job-header">
+                            <div class="company-info">
+                                <div class="company-logo">I</div>
+                                <div class="company-details">
+                                    <h4 class="job-title">UX/UI Designer</h4>
+                                    <p class="company-name">InnovaTech</p>
+                                </div>
+                            </div>
+                            <div class="match-score">
+                                <span class="match-badge">88% match</span>
+                            </div>
+                        </div>
+                        
+                        <div class="job-details">
+                            <div class="job-meta">
+                                <span class="job-location">📍 Rio de Janeiro, RJ</span>
+                                <span class="job-type">💼 PJ</span>
+                                <span class="job-remote">🏢 Presencial</span>
+                            </div>
+                            <div class="job-salary">R$ 6.000 - R$ 9.000</div>
+                        </div>
+                        
+                        <div class="job-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Design System</span>
+                            <span class="tag">Prototipagem</span>
+                        </div>
+                        
+                        <div class="job-actions">
+                            <button class="btn btn-outline btn-small">Ver Detalhes</button>
+                            <button class="btn btn-primary btn-small">Candidatar-se</button>
+                        </div>
+                    </article>
+
+                    <!-- Job Card 3 -->
+                    <article class="job-card">
+                        <div class="job-header">
+                            <div class="company-info">
+                                <div class="company-logo">D</div>
+                                <div class="company-details">
+                                    <h4 class="job-title">Analista de Marketing Digital</h4>
+                                    <p class="company-name">DigitalFlow</p>
+                                </div>
+                            </div>
+                            <div class="match-score">
+                                <span class="match-badge">92% match</span>
+                            </div>
+                        </div>
+                        
+                        <div class="job-details">
+                            <div class="job-meta">
+                                <span class="job-location">📍 Belo Horizonte, MG</span>
+                                <span class="job-type">💼 CLT</span>
+                                <span class="job-remote">🔄 Híbrido</span>
+                            </div>
+                            <div class="job-salary">R$ 4.500 - R$ 7.000</div>
+                        </div>
+                        
+                        <div class="job-tags">
+                            <span class="tag">Google Ads</span>
+                            <span class="tag">Analytics</span>
+                            <span class="tag">SEO</span>
+                        </div>
+                        
+                        <div class="job-actions">
+                            <button class="btn btn-outline btn-small">Ver Detalhes</button>
+                            <button class="btn btn-primary btn-small">Candidatar-se</button>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="section-cta">
+                    <button class="btn btn-outline btn-large">Ver Todas as Vagas</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits">
+            <div class="section-container">
+                <div class="section-header">
+                    <h3 class="section-title">Por que escolher o Emprego+?</h3>
+                    <p class="section-description">
+                        Tecnologia avançada e design centrado no usuário para uma experiência única
+                    </p>
+                </div>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🤖</div>
+                        <h4 class="benefit-title">IA Avançada</h4>
+                        <p class="benefit-description">
+                            Algoritmos inteligentes que encontram as vagas mais compatíveis com seu perfil
+                        </p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">⚡</div>
+                        <h4 class="benefit-title">Processo Rápido</h4>
+                        <p class="benefit-description">
+                            Máximo de 3 cliques para se candidatar a qualquer vaga da plataforma
+                        </p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🎯</div>
+                        <h4 class="benefit-title">Match Personalizado</h4>
+                        <p class="benefit-description">
+                            Score de compatibilidade baseado em suas habilidades e preferências
+                        </p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">📱</div>
+                        <h4 class="benefit-title">Mobile-First</h4>
+                        <p class="benefit-description">
+                            Interface otimizada para dispositivos móveis com design responsivo
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="cta-container">
+                <div class="cta-content">
+                    <h3 class="cta-title">Pronto para encontrar sua próxima oportunidade?</h3>
+                    <p class="cta-description">
+                        Junte-se a milhares de profissionais que já encontraram suas vagas ideais
+                    </p>
+                    <div class="cta-actions">
+                        <button class="btn btn-primary btn-large">Criar Conta Gratuita</button>
+                        <button class="btn btn-outline btn-large">Sou Empresa</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="footer-title">Emprego<span class="logo-plus">+</span></h4>
+                    <p class="footer-description">
+                        Conectando talentos e oportunidades com inteligência artificial
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h5 class="footer-subtitle">Para Candidatos</h5>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Buscar Vagas</a></li>
+                        <li><a href="#" class="footer-link">Criar Perfil</a></li>
+                        <li><a href="#" class="footer-link">Dicas de Carreira</a></li>
+                        <li><a href="#" class="footer-link">Cursos Online</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h5 class="footer-subtitle">Para Empresas</h5>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Publicar Vaga</a></li>
+                        <li><a href="#" class="footer-link">Buscar Candidatos</a></li>
+                        <li><a href="#" class="footer-link">Planos e Preços</a></li>
+                        <li><a href="#" class="footer-link">Analytics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h5 class="footer-subtitle">Suporte</h5>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Central de Ajuda</a></li>
+                        <li><a href="#" class="footer-link">Contato</a></li>
+                        <li><a href="#" class="footer-link">Política de Privacidade</a></li>
+                        <li><a href="#" class="footer-link">Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2024 Emprego+. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
